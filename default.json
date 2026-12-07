@@ -1,3 +1,6 @@
 {
-  "extends": ["github>bitrise-io/renovate-config:security-updates-only"]
+  "extends": ["github>bitrise-io/renovate-config:security-updates-only"],
+  "terraform": { "enabled": false },
+  "terraform-version": { "enabled": false },
+  "terragrunt": { "enabled": false }
 }
