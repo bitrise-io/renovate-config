@@ -1,6 +1,10 @@
 {
   "extends": ["github>bitrise-io/renovate-config:security-updates-only"],
-  "terraform": { "enabled": false },
-  "terraform-version": { "enabled": false },
-  "terragrunt": { "enabled": false }
+  "packageRules": [
+    {
+      "description": "Hold Terraform updates for 14 days, so a tampered HashiCorp release can be spotted before a bump PR's plan runs it.",
+      "matchManagers": ["terraform", "terraform-version", "terragrunt"],
+      "minimumReleaseAge": "14 days"
+    }
+  ]
 }
