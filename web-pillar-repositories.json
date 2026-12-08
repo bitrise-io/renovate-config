@@ -6,9 +6,6 @@
   "extends": [
     ":dependencyDashboard"
   ],
-  "terraform": { "enabled": false },
-  "terraform-version": { "enabled": false },
-  "terragrunt": { "enabled": false },
   "labels": ["renovate", "renovate-web-pillar-repositories"],
   "automergeType": "pr",
   "minimumReleaseAge": "14 days",
